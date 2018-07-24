@@ -190,3 +190,7 @@ May replace `html` in path with `localhost` or with the public domain, whichever
 ```
 sudo ln -s  /usr/share/phpmyadmin /var/www/html/phpmyadmin
 ```
+https://stackoverflow.com/questions/48001569/phpmyadmin-count-parameter-must-be-an-array-or-an-object-that-implements-co
+Edit file '/usr/share/phpmyadmin/libraries/sql.lib.php' 
+Replace: `(count($analyzed_sql_results['select_expr'] == 1)` 
+With: `((count($analyzed_sql_results['select_expr']) == 1)`
