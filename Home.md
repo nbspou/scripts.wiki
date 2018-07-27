@@ -13,3 +13,14 @@ Manual install
 ```
 curl -L https://raw.githubusercontent.com/c9/install/master/install.sh | bash
 ```
+```
+wget https://github.com/tmux/tmux/releases/download/2.2/tmux-2.2.tar.gz
+tar xzf tmux-2.2.tar.gz
+cd tmux-2.2
+sudo apt-get install libevent-dev ncurses-dev -y
+./configure --prefix="/home/kaetemi/.c9/local"
+make
+make install
+rm /home/kaetemi/.c9/bin/tmux
+ln -sf /home/kaetemi/.c9/local/bin/tmux /home/kaetemi/.c9/bin/tmux
+```
