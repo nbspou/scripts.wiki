@@ -16,5 +16,6 @@ sudo postconf -e "sender_canonical_maps = tcp:127.0.0.1:10001"
 sudo postconf -e "sender_canonical_classes = envelope_sender"
 sudo postconf -e "recipient_canonical_maps = tcp:127.0.0.1:10002"
 sudo postconf -e "recipient_canonical_classes = envelope_recipient"
+sudo nano /etc/systemd/system/multi-user.target.wants/postsrsd.service -> edit localdomain
 sudo service postfix reload
 ```
