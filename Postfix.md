@@ -9,3 +9,12 @@ https://seasonofcode.com/posts/custom-domain-e-mails-with-postfix-and-gmail-the-
 https://serverfault.com/questions/635293/postfix-as-email-forwarder-to-gmail-spf-problems
 
 https://www.mind-it.info/2014/02/22/forward-postfix-spf-srs/
+
+```
+sudo apt install postsrsd
+sudo postconf -e "sender_canonical_maps = tcp:127.0.0.1:10001"
+sudo postconf -e "sender_canonical_classes = envelope_sender"
+sudo postconf -e "recipient_canonical_maps = tcp:127.0.0.1:10002"
+sudo postconf -e "recipient_canonical_classes = envelope_recipient"
+sudo service postfix reload
+```
