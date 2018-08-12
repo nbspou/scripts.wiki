@@ -123,8 +123,8 @@ sudo nano /etc/nginx/sites-available/default
 ```
 ```
 server {
-	listen 443 ssl;
-	listen [::]:443 ssl;
+	listen 443 ssl http2;
+	listen [::]:443 ssl http2;
 
 	root /var/www/example.com;
 	
