@@ -74,8 +74,8 @@ server {
 	# listen 80 default_server;
 	# listen [::]:80 default_server;
 
-	listen 443 ssl default_server;
-	listen [::]:443 ssl default_server;
+	listen 443 ssl http2 default_server;
+	listen [::]:443 ssl http2 default_server;
 	
 	ssl on;
 	ssl_certificate /etc/ssl/certs/nginx-selfsigned.crt;
