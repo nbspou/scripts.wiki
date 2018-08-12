@@ -186,6 +186,8 @@ sudo aptitude install phpmyadmin
 ```
 No automatic install (tab, enter), automated password, don't put your root password here since it will be stored plaintext.
 
+https://mirzmaster.wordpress.com/2009/01/16/mysql-access-denied-for-user-debian-sys-maintlocalhost/
+
 May replace `html` in path with `localhost` or with the public domain, whichever is needed.
 ```
 sudo ln -s  /usr/share/phpmyadmin /var/www/html/phpmyadmin
