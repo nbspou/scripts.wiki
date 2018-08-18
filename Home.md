@@ -8,6 +8,8 @@
 127.0.0.1 localhost
 ```
 
+https://unix.stackexchange.com/questions/388499/give-user-permission-to-folder-in-home-directory
+
 ## Dart
 
 ### Stagehand
