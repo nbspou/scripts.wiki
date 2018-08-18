@@ -2,6 +2,12 @@
 
 * https://gridscale.io/en/community/tutorials/hostname-fqdn-ubuntu/
 
+/etc/hosts
+```
+127.0.1.1 hostname.example.com hostname
+127.0.0.1 localhost
+```
+
 ## Dart
 
 ### Stagehand
