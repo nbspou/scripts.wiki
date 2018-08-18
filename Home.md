@@ -1,3 +1,7 @@
+## Resources
+
+* https://gridscale.io/en/community/tutorials/hostname-fqdn-ubuntu/
+
 ## Dart
 
 ### Stagehand
