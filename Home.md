@@ -10,6 +10,8 @@
 
 https://unix.stackexchange.com/questions/388499/give-user-permission-to-folder-in-home-directory
 
+https://copyninja.info/blog/systemd_automount_entry.html
+
 ## Dart
 
 ### Stagehand
