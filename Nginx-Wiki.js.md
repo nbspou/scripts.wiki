@@ -3,8 +3,6 @@ server {
 	listen 443 ssl http2;
 	listen [::]:443 ssl http2;
 
-	root /var/www/html;
-
 	ssl on;
 	ssl_certificate     /etc/letsencrypt/live/example.com/fullchain.pem;
 	ssl_certificate_key /etc/letsencrypt/live/example.com/privkey.pem;
