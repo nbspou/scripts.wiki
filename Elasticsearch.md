@@ -1,6 +1,7 @@
 * https://www.elastic.co/guide/en/elasticsearch/reference/current/deb.html
 * https://dzone.com/articles/install-elasticsearch-on-ubuntu-18041-1
 * https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-elasticsearch-on-ubuntu-14-04
+* https://www.ralphlepore.net/setting-up-basic-authentication-with-elasticsearch/
 
 # Steps
 
