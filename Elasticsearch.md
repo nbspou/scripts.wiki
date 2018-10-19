@@ -2,6 +2,7 @@
 * https://dzone.com/articles/install-elasticsearch-on-ubuntu-18041-1
 * https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-elasticsearch-on-ubuntu-14-04
 * https://www.ralphlepore.net/setting-up-basic-authentication-with-elasticsearch/
+* https://docs.nginx.com/nginx/admin-guide/security-controls/configuring-http-basic-authentication/
 
 # Steps
 
