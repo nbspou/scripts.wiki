@@ -33,6 +33,7 @@ server {
 		proxy_pass http://localhost:9200;
 		proxy_http_version 1.1;
 		proxy_set_header Upgrade $http_upgrade;
+		auth_basic "Example";
 		auth_basic_user_file /etc/nginx/.htpasswd;
 	}
 }
