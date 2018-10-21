@@ -20,6 +20,7 @@ Various commands.
 kubectl --kubeconfig="batman-kubeconfig.yaml" get secrets
 kubectl --kubeconfig="batman-kubeconfig.yaml" get pvc
 kubectl --kubeconfig="batman-kubeconfig.yaml" get pods
+kubectl --kubeconfig="batman-kubeconfig.yaml" get services
 ```
 
 Secrets are passwords, PVC are Presistent Volume Claims, Pods are microservices.
