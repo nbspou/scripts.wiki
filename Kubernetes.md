@@ -1,6 +1,8 @@
 * https://kubernetes.io/docs/tasks/tools/install-kubectl/
 * https://www.digitalocean.com/docs/kubernetes/how-to/connect-with-kubectl/
 * https://kubernetes.io/docs/tutorials/stateful-application/mysql-wordpress-persistent-volume/
+* https://github.com/helm/charts/tree/master/stable/wordpress
+* https://helm.sh/
 
 On Windows, install the command line tools.
 ```
