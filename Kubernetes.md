@@ -14,3 +14,12 @@ Test if it's working.
 ```
 kubectl --kubeconfig="cluster1-kubeconfig-dupe.yaml" get nodes
 ```
+
+Various commands.
+```
+kubectl --kubeconfig="batman-kubeconfig.yaml" get secrets
+kubectl --kubeconfig="batman-kubeconfig.yaml" get pvc
+kubectl --kubeconfig="batman-kubeconfig.yaml" get pods
+```
+
+Secrets are passwords, PVC are Presistent Volume Claims, Pods are microservices.
