@@ -23,3 +23,9 @@ kubectl --kubeconfig="batman-kubeconfig.yaml" get pods
 ```
 
 Secrets are passwords, PVC are Presistent Volume Claims, Pods are microservices.
+
+```
+kubectl --kubeconfig="batman-kubeconfig.yaml" create -f mysql-deployment.yaml
+```
+
+Use `create -f` to create resources by file, or `create secret` etc by command line.
