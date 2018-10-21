@@ -7,6 +7,7 @@
 On Windows, install the command line tools.
 ```
 choco install kubernetes-cli
+choco install kubernetes-helm
 ```
 
 Test if it's working.
