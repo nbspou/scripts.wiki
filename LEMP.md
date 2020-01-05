@@ -67,6 +67,8 @@ server {
 	}
 
 	location / {
+		# Enable the following line only if you want to enforce HSTS on your entire domain
+		# add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
 		return 301 https://$host$request_uri;
 	}
 }
