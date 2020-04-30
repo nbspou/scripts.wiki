@@ -42,9 +42,12 @@ Generate a self signed certificate for development
 sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/nginx-selfsigned.key -out /etc/ssl/certs/nginx-selfsigned.crt
 ```
 Let's Encrypt! Generate a certificate for a domain
+On Ubunut 18 LTS, use certbot ppa, 18 and higher don't
 ```
 sudo add-apt-repository ppa:certbot/certbot
 sudo aptitude update
+```
+```
 sudo aptitude install letsencrypt
 ```
 Set default configuration to handle Let's Encrypt and redirect to HTTPS
