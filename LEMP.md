@@ -148,12 +148,12 @@ server {
 sudo nginx -t
 sudo service nginx reload
 ```
-Set up automatic certificate renewal, append `&& /etc/init.d/nginx reload` to the cron configuration.
+Set up automatic certificate renewal, append `; /etc/init.d/nginx reload` to the cron configuration.
 ```
 sudo nano /etc/cron.d/certbot
 ```
 ```
-0 */12 * * * root test -x /usr/bin/certbot -a \! -d /run/systemd/system && perl -e 'sleep int(rand(43200))' && certbot -q renew && /etc/init.d/nginx reload
+0 */12 * * * root test -x /usr/bin/certbot -a \! -d /run/systemd/system && perl -e 'sleep int(rand(43200))' && certbot -q renew; /etc/init.d/nginx reload
 ```
 
 ### PHP
