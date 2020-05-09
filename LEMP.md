@@ -167,7 +167,7 @@ sudo nano /etc/letsencrypt/renewal-hooks/post/reload-services.sh
 service nginx reload
 ```
 ```
-chmod 750 /etc/letsencrypt/renewal-hooks/post/reload-services.sh
+sudo chmod 750 /etc/letsencrypt/renewal-hooks/post/reload-services.sh
 ```
 
 ### PHP
