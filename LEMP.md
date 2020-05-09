@@ -162,6 +162,7 @@ Set up automatic certificate renewal.
 ```
 sudo nano /etc/letsencrypt/renewal-hooks/post/reload-services.sh
 ```
+```
 #!/bin/sh
 service nginx reload
 ```
